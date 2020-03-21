@@ -1,0 +1,1 @@
+This repo is live! I'm very excited to gain experience with React in this course, it will be very useful at work.
